@@ -1,0 +1,28 @@
+# Source control + IDE
+.git/
+.gitignore
+.vscode/
+.idea/
+
+# Tests + coverage
+__tests__/
+*.test.js
+*.spec.js
+coverage/
+.nyc_output/
+
+# Dev config
+.eslintrc*
+.prettierrc*
+jest.config.js
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+
+# Environment
+.env*
+*.log
+
+# Other
+.DS_Store

@@ -1,0 +1,100 @@
+/* Toast notification styles */
+
+.toast-container {
+  position: fixed;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  pointer-events: none;
+  padding: 1rem;
+  max-width: 420px;
+}
+
+.toast-top-right    { top: 0; right: 0; }
+.toast-top-left     { top: 0; left: 0; }
+.toast-top-center   { top: 0; left: 50%; transform: translateX(-50%); }
+.toast-bottom-right { bottom: 0; right: 0; flex-direction: column-reverse; }
+.toast-bottom-left  { bottom: 0; left: 0; flex-direction: column-reverse; }
+.toast-bottom-center{ bottom: 0; left: 50%; transform: translateX(-50%); flex-direction: column-reverse; }
+
+.toast {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: var(--fc-toast-bg, #ffffff);
+  color: var(--fc-toast-color, #1e293b);
+  border-radius: 6px;
+  padding: 0.85rem 1rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  border-left: 4px solid var(--fc-toast-border, #2563eb);
+  pointer-events: auto;
+  font-size: 0.92rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  animation: fc-toast-in 0.2s ease-out;
+  min-width: 280px;
+}
+
+@keyframes fc-toast-in {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.toast-success { border-left-color: var(--fc-toast-success, #16a34a); }
+.toast-error   { border-left-color: var(--fc-toast-error,   #dc2626); }
+.toast-warning { border-left-color: var(--fc-toast-warning, #f59e0b); }
+.toast-info    { border-left-color: var(--fc-toast-info,    #2563eb); }
+
+.toast-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: white;
+  flex-shrink: 0;
+}
+
+.toast-success .toast-icon { background: var(--fc-toast-success, #16a34a); }
+.toast-error   .toast-icon { background: var(--fc-toast-error,   #dc2626); }
+.toast-warning .toast-icon { background: var(--fc-toast-warning, #f59e0b); }
+.toast-info    .toast-icon { background: var(--fc-toast-info,    #2563eb); }
+
+.toast-message {
+  flex: 1;
+  line-height: 1.4;
+}
+
+.toast-action {
+  background: transparent;
+  border: 1px solid currentColor;
+  color: inherit;
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  cursor: pointer;
+  opacity: 0.85;
+}
+.toast-action:hover { opacity: 1; }
+
+.toast-close {
+  background: transparent;
+  border: none;
+  color: inherit;
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+  opacity: 0.5;
+  padding: 0 0.25rem;
+}
+.toast-close:hover { opacity: 1; }
+
+/* Dark theme */
+[data-theme='dark'] .toast {
+  background: #1e293b;
+  color: #f1f5f9;
+}

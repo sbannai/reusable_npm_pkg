@@ -1,0 +1,11 @@
+# Private registry configuration for @yourorg-scoped packages.
+# Copy to .npmrc and set NPM_TOKEN in your CI/CD environment.
+
+@yourorg:registry=https://npm.yourorg.com/
+//npm.yourorg.com/:_authToken=${NPM_TOKEN}
+
+# Use npm public registry for everything else
+registry=https://registry.npmjs.org/
+
+# Strict SSL recommended for production
+strict-ssl=true

@@ -1,0 +1,78 @@
+.fc-file-upload {
+  border: 2px dashed var(--fc-border, #cbd5e1);
+  border-radius: 8px;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  background: var(--fc-bg-subtle, #f8fafc);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.fc-file-upload:hover {
+  border-color: var(--fc-primary, #2563eb);
+  background: var(--fc-bg-hover, #f1f5f9);
+}
+
+.fc-file-upload:focus {
+  outline: none;
+  border-color: var(--fc-primary, #2563eb);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.fc-file-upload.fc-dragging {
+  border-color: var(--fc-primary, #2563eb);
+  background: rgba(37, 99, 235, 0.05);
+  transform: scale(1.01);
+}
+
+.fc-upload-icon {
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+  color: var(--fc-primary, #2563eb);
+}
+
+.fc-upload-label {
+  font-weight: 500;
+  color: var(--fc-text, #1e293b);
+  margin-bottom: 0.35rem;
+}
+
+.fc-upload-hint {
+  font-size: 0.82rem;
+  color: var(--fc-text-muted, #64748b);
+  margin-top: 0.2rem;
+}
+
+.fc-upload-error {
+  color: var(--fc-error, #dc2626);
+  font-size: 0.88rem;
+  margin-top: 0.75rem;
+  font-weight: 500;
+}
+
+.fc-upload-progress {
+  margin-top: 1rem;
+  background: var(--fc-border, #e2e8f0);
+  border-radius: 4px;
+  height: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.fc-upload-progress-bar {
+  background: var(--fc-primary, #2563eb);
+  height: 100%;
+  transition: width 0.2s ease;
+}
+
+.fc-upload-progress span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: white;
+  text-shadow: 0 0 2px rgba(0, 0, 0, 0.4);
+}
